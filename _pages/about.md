@@ -63,6 +63,7 @@ My research interests revolve around leveraging statistical learning and deep le
 <h2 class="news-h">&#128640; News</h2>
 
 <div class="news">
+<div class="news-item"><div class="news-date">Dec 2026</div><div class="news-body">&#127891; I passed my Ph.D. oral examination.</div></div>
 <div class="news-item"><div class="news-date">Oct 2026</div><div class="news-body">&#127908; I presented <em>"From 2D to 3D: AI-Driven Mapping of Brain Metabolism and Its Implications for Alzheimer’s Disease"</em> at <strong>UF AI Days</strong> in Gainesville, FL.</div></div>
 <div class="news-item"><div class="news-date">Aug 2026</div><div class="news-body">&#128188; After an amazing summer, I've concluded my internship as an <strong>AI Discovery Data Science Intern</strong> in the Advanced Intelligence (AI) department at <strong>Eli Lilly and Company</strong> &mdash; grateful for the projects, mentorship, and growth this experience brought.</div></div>
 <div class="news-item"><div class="news-date">Jun 2026</div><div class="news-body">&#128196; My first author paper <em>"Machine-learning-based prediction of clinical outcomes in gliomas using glycomic features"</em> is published in <strong>Computational and Structural Biotechnology Journal</strong>. <a href="https://doi.org/10.34133/csbj.0153" target="_blank" rel="noopener">DOI</a></div></div>
